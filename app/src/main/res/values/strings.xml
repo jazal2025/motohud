@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MotoHUD</string>
+
+    <!-- Notificación servicio en primer plano -->
+    <string name="notif_channel_name">Navegación activa</string>
+    <string name="notif_channel_desc">MotoHUD navegando en segundo plano</string>
+    <string name="notif_title">MotoHUD activo</string>
+    <string name="notif_text">GPS y navegación en curso</string>
+
+    <!-- Pantalla de selección de destino en mapa -->
+    <string name="select_destination">Selecciona destino</string>
+    <string name="map_select_hint">Pulsa el mapa para colocar el destino</string>
+    <string name="confirm_destination">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+</resources>

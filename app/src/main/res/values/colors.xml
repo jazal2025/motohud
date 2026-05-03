@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="hud_bg">#FF080808</color>
+    <color name="speed_green">#FF1D9E75</color>
+    <color name="ic_launcher_background">#FF080808</color>
+</resources>

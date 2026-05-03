@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Flecha vertical principal en verde HUD -->
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M54,28 L42,46 L51,46 L51,80 L57,80 L57,46 L66,46 Z" />
+
+    <!-- Pequeña flecha amarilla en la base que sugiere "girar a la derecha" -->
+    <path
+        android:fillColor="#F5C447"
+        android:pathData="M40,72 L40,62 Q40,55 47,55 L62,55 L62,50 L74,58 L62,66 L62,61 L48,61 Q46,61 46,63 L46,72 Z" />
+</vector>
